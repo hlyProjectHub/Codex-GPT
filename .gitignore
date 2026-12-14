@@ -1,0 +1,17 @@
+# macOS 和编辑器生成的本机文件
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*~
+
+# 本地配置与凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.codex/
