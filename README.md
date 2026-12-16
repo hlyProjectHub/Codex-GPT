@@ -28,6 +28,7 @@
 
 ## 任务与协作
 
+- [什么时候用 Skydive，什么时候交给 Codex？](03-任务与协作/Skydive使用场景与选用指南.md)　用一个模拟器案例看懂 Skydive、手机语音和 Computer Use 的分工。
 - [Skydive 与 iOS 开发实操指南](03-任务与协作/Skydive-iOS开发指南.md)　配置 Mac 操作规则，对照设计稿、检查模拟器交互和复现问题。
 - [Plan 与 Goal 使用指南](03-任务与协作/Codex-Plan与Goal使用指南.md) · [Goals 使用指南](03-任务与协作/Codex-Goals-使用指南.md)　从讨论方案到验证任务是否完成。
 - [聊天上下文管理](03-任务与协作/聊天上下文管理.md) · [侧聊与分支](03-任务与协作/Codex-side与fork.md)　决定何时压缩上下文、临时提问或分出新会话。
